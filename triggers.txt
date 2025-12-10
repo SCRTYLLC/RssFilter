@@ -1,0 +1,31 @@
+# triggers.txt - example trigger config
+// Phrase triggers
+t_trump,TITLE,Donald Trump
+t_trump_desc,DESCRIPTION,Donald Trump
+
+t_nvidia,TITLE,Nvidia
+t_nvidia_desc,DESCRIPTION,Nvidia
+
+t_skhynix,TITLE,SKHynix
+t_skhynix_desc,DESCRIPTION,SKHynix
+
+t_sp500,TITLE,s&p500
+t_sp500_desc,DESCRIPTION,S&P500
+
+t_tariffs,DESCRIPTION,global politics
+t_fed_rate_cut,DESCRIPTION,Fed rate cut
+t_earnings,DESCRIPTION,earnings
+t_earnings_title,TITLE,earnings
+
+t_openai,TITLE,OpenAi
+t_openai_desc,DESCRIPTION, openai
+
+// Breaking news: match "Breaking" in title
+t_breaking,TITLE,BREAKING
+t_breaking2,TITLE,BREAKING NEWS
+
+// Composite examples: story about Trump and tariffs
+t_trump_and_tariffs,AND,t_trump,t_tariffs
+
+// Add the triggers we want to monitor
+ADD,t_trump,t_trump_desc,t_trump_and_tariffs,t_tariffs,t_sp500,t_fed_rate_cut,t_earnings,t_earnings_title,t_breaking,t_breaking2,t_nvidia,t_skhynix,t_openai
